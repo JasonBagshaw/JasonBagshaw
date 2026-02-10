@@ -1,16 +1,34 @@
-## Hi there 👋
+# Jason Bagshaw – Data Scientist
 
-<!--
-**JasonBagshaw/JasonBagshaw** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Data Scientist with strong foundations in machine learning, statistics, and Python.
 
-Here are some ideas to get you started:
+Recently completed the London School of Economics Data Analytics Career Accelerator (Distinction).
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Technical Skills
+
+- Python (pandas, NumPy, scikit-learn)
+- SQL
+- Machine Learning
+- Data Analysis
+- Data Visualisation (Power BI, matplotlib, seaborn)
+
+## Projects
+
+### Customer Churn Prediction
+Machine learning model predicting customer churn using Random Forest and Logistic Regression.
+
+Skills demonstrated:
+- Data cleaning
+- Feature engineering
+- Model training
+- Model evaluation
+- ROC curve analysis
+
+GitHub repository:
+https://github.com/JasonBagshaw/customer-churn-prediction
+
+## Currently Learning
+
+- Advanced machine learning
+- Model deployment
+- MLOps fundamentals
