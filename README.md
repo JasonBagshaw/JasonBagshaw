@@ -27,8 +27,3 @@ Skills demonstrated:
 GitHub repository:
 https://github.com/JasonBagshaw/customer-churn-prediction
 
-## Currently Learning
-
-- Advanced machine learning
-- Model deployment
-- MLOps fundamentals
